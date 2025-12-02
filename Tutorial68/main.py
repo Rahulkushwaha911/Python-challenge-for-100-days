@@ -1,0 +1,2 @@
+#Write a program to clar the clutter inside  a folder on your computer.You should use os module to rename all the png images from 1.png all the way till n.png where n is the number of png files in that folder. Do the same for other fil formats
+;;;;
